@@ -7,8 +7,9 @@ Common Optional fields
 date - (optional) The current date in UTC format. Recommended for non-realtime communication with the hub.
 Registering channels
 
-|register:[""] |Req |List of channels that this node is listening for.| |:-----------------|:---|:------------------------------------------------| 
-|nodeName:"" |Opt |Name of this node (recommended to be a unique static identifier), if blank a GUID will be returned.|
+| register:[""] | Req | List of channels that this node is listening for. | 
+| :----------------- | :--- | :------------------------------------------------ | 
+| nodeName:"" | Opt | Name of this node (recommended to be a unique static identifier), if blank a GUID will be returned. |
 Registration response
 
 |status:"" |Req |Status indicating the node was registered. ("registered")| |:-----------------|:---|:--------------------------------------------------------| 
