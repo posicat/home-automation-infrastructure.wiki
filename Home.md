@@ -6,4 +6,4 @@ Home automation has been the dream of many people, but for various vendors, all 
 ### Communications Hub
 [Hub Communication Format](Hub-Communication-Format)
 
-[Defined Communications Packets]
+[Defined Communications Packets](Defined-Communications-Packets)
