@@ -1,5 +1,7 @@
 Introduction
 
+WAS : https://github.com/posicat/home-automation-infrastructure/wiki/Hub-Communication-Format
+
 Data is formatted as JSON as it’s extensible, and flexible, plus just about every language has a library for it, including browsers, and Arduinos.
 Protocol fields
 Common Optional fields
